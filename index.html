@@ -110,7 +110,7 @@
         /* Floating bottom order bar concept - Hidden by default on page load */
         .order-slide-bar {
             position: fixed;
-            bottom: -120px;
+            bottom: -100vh;
             left: 0;
             width: 100%;
             background: #111111;
@@ -122,10 +122,11 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            border-top: 2px solid transparent; /* Hidden border when inactive */
+            border-top: 2px solid #d4af37;
         }
         .order-slide-bar.active {
-            bottom: 0;
+    bottom: 0;
+}
             border-top: 2px solid #d4af37; /* Visible yellow line only when active */
         }
         .order-slide-bar__info {
